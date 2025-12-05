@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель - Автосервис</title>
+    <link rel="stylesheet" href="admin-style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Шапка админки -->
+        <header class="admin-header">
+            <h1>⚙️ Админ-панель</h1>
+            <div class="admin-nav">
+                <button class="nav-btn active" onclick="showSection('cars')">Автомобили</button>
+                <button class="nav-btn" onclick="showSection('works')">Работы</button>
+                <button class="nav-btn" onclick="showSection('users')">Пользователи</button>
+            </div>
+        </header>
+
+        <!-- Основной контент -->
+        <main class="admin-content">
+            <!-- Раздел автомобилей -->
+            <section id="carsSection" class="admin-section">
+                <div class="section-header">
+                    <h2>Управление автомобилями</h2>
+                    <button class="btn btn-primary" onclick="showAddCarModal()">+ Добавить авто</button>
+                </div>
+                <div class="cars-list-admin" id="carsListAdmin">
+                    <!-- Список автомобилей для администрирования -->
+                </div>
+            </section>
+
+            <!-- Раздел работ -->
+            <section id="worksSection" class="admin-section" style="display: none;">
+                <div class="section-header">
+                    <h2>Управление работами</h2>
+                    <button class="btn btn-primary" onclick="showAddWorkModal()">+ Добавить работу</button>
+                </div>
+                <div class="works-list-admin" id="worksListAdmin">
+                    <!-- Список работ для администрирования -->
+                </div>
+            </section>
+
+            <!-- Раздел пользователей -->
+            <section id="usersSection" class="admin-section" style="display: none;">
+                <div class="section-header">
+                    <h2>Управление пользователями</h2>
+                    <button class="btn btn-primary" onclick="showAddUserModal()">+ Добавить пользователя</button>
+                </div>
+                <div class="users-list-admin" id="usersListAdmin">
+                    <!-- Список пользователей -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Кнопка возврата -->
+        <footer class="admin-footer">
+            <button class="btn btn-secondary" onclick="window.location.href='index.html'">
+                ← Вернуться в приложение
+            </button>
+        </footer>
+    </div>
+
+    <!-- Модальные окна -->
+    <div id="modalContainer"></div>
+
+    <script src="admin-script.js"></script>
+</body>
+</html>

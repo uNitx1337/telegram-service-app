@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автосервис - Техобслуживание автомобилей</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Шапка -->
+        <header class="header">
+            <h1>🚗 Автосервис</h1>
+            <div class="user-info" id="userInfo">
+                <span>Загрузка...</span>
+            </div>
+        </header>
+
+        <!-- Основной контент -->
+        <main class="main-content">
+            <!-- Список автомобилей -->
+            <section class="cars-section">
+                <h2>Автомобили в сервисе</h2>
+                <div class="cars-list" id="carsList">
+                    <!-- Автомобили будут загружаться здесь -->
+                </div>
+            </section>
+
+            <!-- Карточка автомобиля (скрыта по умолчанию) -->
+            <section class="car-details-section" id="carDetails" style="display: none;">
+                <div class="back-button" onclick="showCarList()">
+                    ← Назад к списку
+                </div>
+                <div class="car-details" id="carDetailsContent">
+                    <!-- Детали автомобиля будут загружаться здесь -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Модальное окно для выбора работы -->
+        <div class="modal" id="workModal">
+            <div class="modal-content">
+                <h3>Выберите работу</h3>
+                <div class="works-list" id="worksListModal">
+                    <!-- Список работ для выбора -->
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn-secondary" onclick="closeWorkModal()">Отмена</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
